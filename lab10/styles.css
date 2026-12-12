@@ -38,17 +38,13 @@ nav li {
   text-indent: -24px;
 }
 
-a {
-  color: white;
-}
-
+a,
 a:visited {
   color: blue;
 }
 
-a:hover,
-a:focus {
-  color: lightblue
+a:active {
+  color: lightblue;
 }
 
 nav {
