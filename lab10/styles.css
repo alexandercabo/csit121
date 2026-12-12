@@ -37,3 +37,17 @@ nav li {
   padding-left: 24px;
   text-indent: -24px;
 }
+
+a {
+  color: white;
+}
+
+a:visited {
+  color: blue;
+}
+
+a:hover,
+a:focus {
+  color: lightblue
+}
+  
