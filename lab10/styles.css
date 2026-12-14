@@ -37,3 +37,14 @@ nav li {
   padding-left: 24px;
   text-indent: -24px;
 }
+
+nav {
+  background-color: white;
+  border-radius: 0;
+  padding: 8px 12px;
+  display: inline-block;
+}
+
+nav a {
+  color: blue;
+}
